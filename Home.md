@@ -1,7 +1,7 @@
 # Dover
 ### _Scalable Subgraph Isomorphism_
 
-Installation instructions will be available.
+Installation instructions are [available](Installation).
 
 There is information available here about the [[Interfaces|Interfaces]].
 
