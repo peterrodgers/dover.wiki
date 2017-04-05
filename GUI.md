@@ -14,7 +14,7 @@ If no parameters are passed through the command line, the GUI opens. This is a u
 ## Selecting a Target Graph
 Select a target graph by clicking **`Open File`** in the target graph panel. This will allow a directory to be selected contain the various buffers and ``.info`` file. This graph can be cleared by clicking **`Clear Selection`**.
 
-It is possible to **`Create`** and **`Edit`** a target graph. Editing a graph is inadvisable if the graph contains more than around 100 nodes. Creating and editing a graph uses the Graph Editor.
+It is possible to **`Create`** and **`Edit`** a target graph. Editing a graph is inadvisable if the graph contains more than around 30 nodes. Creating and editing a graph uses the Graph Editor.
 
 ![Exact Subgraph Isomorphism](images/exactSubgraph.png)
 
