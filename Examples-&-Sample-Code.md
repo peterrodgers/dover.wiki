@@ -39,3 +39,19 @@ for(int e = 0; e < g.getNumberOfEdges(); e++) {
 	}
 }
 ```
+
+The DisplayGraph package is included in the distribution. It allows visualization of small graphs. The limit for comprehensible visualization is around 30 nodes. This command creates a DisplayGraph:
+```java
+// visualize the graph. This creates a new DisplayGraph and window to show it in
+g.displayFastGraph();
+```
+
+Graphs can be saved and loaded. The default directory is data/ under the current working directory, although other locations can be specified:
+```java
+// this will create a new directory if it does not already exist
+// It contains the ByteBuffers and information about the graph
+g.saveBuffers(null, "test");
+		
+// This creates a new graph from the saved data
+FastGraph loadGraph = FastGraph.loadBuffersGraphFactory(null, "test");
+```
