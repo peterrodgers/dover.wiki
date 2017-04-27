@@ -1,5 +1,5 @@
 # Dover
-### _Scalable Subgraph Isomorphism_
+### _Scalable Algorithms for Graph Mining in Java_
 
 Installation instructions are [available](Installation).
 
