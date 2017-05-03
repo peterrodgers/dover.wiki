@@ -13,7 +13,7 @@ There are a number of methods to profile.
 ### FanMod
 FanMod can be downloaded from [their website](http://theinf1.informatik.uni-jena.de/motifs/). There is a link to the Windows zipped exe further down the page.
 
-This requires files to be in adjacency list format. There is a converter to do that in Dover - TBD.
+This requires files to be in adjacency list format. There is a converter to do that in Dover - `AdjacencyListCreator`. Simply change the name of the input graph (and the location of the output if required) in Lines 26-29 and run. The file will be saved in a format that FanMod will accept.
 
 ### Nauty
 TBD
